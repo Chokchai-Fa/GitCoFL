@@ -9,3 +9,4 @@ torchinfo
 GitPython
 numpy
 psutil
+seaborn
